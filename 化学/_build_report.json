@@ -1,0 +1,572 @@
+{
+  "build": {
+    "2016": [
+      170,
+      13
+    ],
+    "2017": [
+      492,
+      12
+    ],
+    "2018": [
+      577,
+      12
+    ],
+    "2019": [
+      583,
+      12
+    ],
+    "2020": [
+      659,
+      12
+    ],
+    "2021": [
+      153,
+      305,
+      22,
+      22
+    ],
+    "2022": [
+      18,
+      8
+    ],
+    "2024": [
+      115,
+      253,
+      20,
+      20
+    ],
+    "2025": [
+      18,
+      9
+    ],
+    "2026": [
+      18,
+      10
+    ]
+  },
+  "audit": {
+    "2016_全国Ⅰ卷_理综化学": {
+      "解析.md": {
+        "chars": 10728,
+        "questions": [
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          26,
+          27,
+          28,
+          36,
+          37,
+          38
+        ],
+        "images": 40,
+        "missing_images": [],
+        "formula_markers": 0,
+        "dollars_even": true,
+        "empty_placeholders": 41
+      },
+      "题目.md": {
+        "chars": 5823,
+        "questions": [
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          26,
+          27,
+          28,
+          36,
+          37,
+          38
+        ],
+        "images": 10,
+        "missing_images": [],
+        "formula_markers": 0,
+        "dollars_even": true,
+        "empty_placeholders": 41
+      }
+    },
+    "2017_全国Ⅰ卷_理综化学": {
+      "解析.md": {
+        "chars": 12198,
+        "questions": [
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          26,
+          27,
+          28,
+          35,
+          36
+        ],
+        "images": 50,
+        "missing_images": [],
+        "formula_markers": 0,
+        "dollars_even": true,
+        "empty_placeholders": 40
+      },
+      "题目.md": {
+        "chars": 5011,
+        "questions": [
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          26,
+          27,
+          28,
+          35,
+          36
+        ],
+        "images": 16,
+        "missing_images": [],
+        "formula_markers": 0,
+        "dollars_even": true,
+        "empty_placeholders": 40
+      }
+    },
+    "2018_全国Ⅰ卷_理综化学": {
+      "解析.md": {
+        "chars": 14047,
+        "questions": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "images": 41,
+        "missing_images": [],
+        "formula_markers": 0,
+        "dollars_even": true,
+        "empty_placeholders": 41
+      },
+      "题目.md": {
+        "chars": 5428,
+        "questions": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "images": 21,
+        "missing_images": [],
+        "formula_markers": 0,
+        "dollars_even": true,
+        "empty_placeholders": 41
+      }
+    },
+    "2019_全国Ⅰ卷_理综化学": {
+      "解析.md": {
+        "chars": 16944,
+        "questions": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "images": 60,
+        "missing_images": [],
+        "formula_markers": 0,
+        "dollars_even": true,
+        "empty_placeholders": 42
+      },
+      "题目.md": {
+        "chars": 5288,
+        "questions": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "images": 25,
+        "missing_images": [],
+        "formula_markers": 0,
+        "dollars_even": true,
+        "empty_placeholders": 42
+      }
+    },
+    "2020_全国Ⅰ卷_理综化学": {
+      "解析.md": {
+        "chars": 22439,
+        "questions": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "images": 42,
+        "missing_images": [],
+        "formula_markers": 0,
+        "dollars_even": true,
+        "empty_placeholders": 40
+      },
+      "题目.md": {
+        "chars": 6690,
+        "questions": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "images": 20,
+        "missing_images": [],
+        "formula_markers": 0,
+        "dollars_even": true,
+        "empty_placeholders": 40
+      }
+    },
+    "2021_河北卷_化学": {
+      "解析.md": {
+        "chars": 25596,
+        "questions": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18
+        ],
+        "images": 69,
+        "missing_images": [],
+        "formula_markers": 0,
+        "dollars_even": true,
+        "empty_placeholders": 28
+      },
+      "题目.md": {
+        "chars": 7980,
+        "questions": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18
+        ],
+        "images": 33,
+        "missing_images": [],
+        "formula_markers": 0,
+        "dollars_even": true,
+        "empty_placeholders": 28
+      }
+    },
+    "2022_河北卷_化学": {
+      "解析.md": {
+        "chars": 8940,
+        "questions": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18
+        ],
+        "images": 36,
+        "missing_images": [],
+        "formula_markers": 0,
+        "dollars_even": true,
+        "empty_placeholders": 0
+      },
+      "题目.md": {
+        "chars": 7170,
+        "questions": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18
+        ],
+        "images": 18,
+        "missing_images": [],
+        "formula_markers": 0,
+        "dollars_even": true,
+        "empty_placeholders": 0
+      }
+    },
+    "2024_河北卷_化学": {
+      "解析.md": {
+        "chars": 21670,
+        "questions": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18
+        ],
+        "images": 49,
+        "missing_images": [],
+        "formula_markers": 0,
+        "dollars_even": true,
+        "empty_placeholders": 0
+      },
+      "题目.md": {
+        "chars": 7090,
+        "questions": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18
+        ],
+        "images": 19,
+        "missing_images": [],
+        "formula_markers": 0,
+        "dollars_even": true,
+        "empty_placeholders": 0
+      }
+    },
+    "2025_河北卷_化学": {
+      "解析.md": {
+        "chars": 9797,
+        "questions": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18
+        ],
+        "images": 36,
+        "missing_images": [],
+        "formula_markers": 0,
+        "dollars_even": true,
+        "empty_placeholders": 0
+      },
+      "题目.md": {
+        "chars": 7696,
+        "questions": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18
+        ],
+        "images": 18,
+        "missing_images": [],
+        "formula_markers": 0,
+        "dollars_even": true,
+        "empty_placeholders": 0
+      }
+    },
+    "2026_河北卷_化学": {
+      "解析.md": {
+        "chars": 9578,
+        "questions": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18
+        ],
+        "images": 36,
+        "missing_images": [],
+        "formula_markers": 0,
+        "dollars_even": true,
+        "empty_placeholders": 0
+      },
+      "题目.md": {
+        "chars": 7233,
+        "questions": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18
+        ],
+        "images": 18,
+        "missing_images": [],
+        "formula_markers": 0,
+        "dollars_even": true,
+        "empty_placeholders": 0
+      }
+    }
+  }
+}
